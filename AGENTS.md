@@ -160,7 +160,7 @@ How to help:
     commands.
   - Generated files go through `write_private()` (atomic, 0600).
   - Everything interpolated into a shell string goes through `shlex.quote`.
-  - Names that reach a sops path go through `check_name()`.
+  - Names that reach a sops path must match `NAME_RE`.
 - **`AGENT_RULES` has one source:** the constant in `bin/actas`. If you change
   it, paste the new text into this file and into `skills/actas/SKILL.md`. The
   test in `tests/test_agent_rules.py` fails until all three match.
